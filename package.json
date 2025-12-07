@@ -1,0 +1,21 @@
+{
+  "name": "home-gpt",
+  "version": "1.0.0",
+  "description": "Fully private ChatGPT-style web app with a Python backend and local LLM",
+  "scripts": {
+    "test": "jest",
+    "playwright:test": "playwright test --config=playwright-tests/playwright.config.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.41.1",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "roots": [
+      "<rootDir>/tests"
+    ]
+  },
+  "license": "MIT"
+}

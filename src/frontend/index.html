@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HomeGPT - Private Chat</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-gradient"></div>
+    <div class="app-shell">
+      <header class="top-bar">
+        <div class="brand">
+          <div class="brand-mark">HG</div>
+          <div>
+            <div class="brand-title">HomeGPT</div>
+            <div class="brand-subtitle">Fully local ChatGPT-style assistant</div>
+          </div>
+        </div>
+        <div class="status-pill" id="status-pill">Offline • Local only</div>
+      </header>
+
+      <main class="chat-window">
+        <div id="conversation" class="conversation"></div>
+      </main>
+
+      <footer class="composer">
+        <form id="chat-form" class="composer-form">
+          <textarea
+            id="prompt-input"
+            name="prompt"
+            rows="1"
+            placeholder="Send a message. Shift+Enter for new line."
+            autocomplete="off"
+          ></textarea>
+          <button type="submit" id="send-button" aria-label="Send message">
+            Send
+          </button>
+        </form>
+        <div class="status-line" id="status-line"></div>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
