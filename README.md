@@ -2,6 +2,10 @@
 
 HomeGPT is a privacy-first, offline chat interface that mimics the ChatGPT UX while running entirely on your own hardware. A Python backend serves a local HuggingFace 20B model (no OpenAI calls), and a lightweight JavaScript frontend handles the conversation flow.
 
+## Disclaimer
+
+This app was 100% vibe coded as project for experimenting with the limits of OAI's Codex agent.
+
 ## Features
 - Offline-first: uses local weights if present; will auto-download from HuggingFace when missing (unless `MODEL_AUTO_DOWNLOAD=0` or offline flags are set).
 - ChatGPT-inspired UI with continuous conversation flow and keyboard shortcuts (Enter to send, Shift+Enter for newline).
